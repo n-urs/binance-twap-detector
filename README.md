@@ -60,8 +60,8 @@ has its own minimum-quantity filter to ignore dust trades.
 ## Install
 
 ```bash
-git clone https://github.com/<you>/<repo>.git
-cd <repo>
+git clone https://github.com/n-urs/binance-twap-detector.git
+cd binance-twap-detector
 python -m venv .venv
 # Windows:  .venv\Scripts\activate
 # macOS/Linux:  source .venv/bin/activate
@@ -115,4 +115,4 @@ analysis of trade sizes). It is not required by the TWAP detector.
 
 ## License
 
-[MIT](LICENSE) — remember to put your name in the `LICENSE` file's copyright line.
+[MIT](LICENSE)
